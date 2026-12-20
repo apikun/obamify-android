@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Obamify" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/obamify_background</item>
+        <item name="android:statusBarColor">@color/obamify_background</item>
+        <item name="android:navigationBarColor">@color/obamify_background</item>
+    </style>
+</resources>

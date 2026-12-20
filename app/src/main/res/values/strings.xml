@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">obamify</string>
+    <string name="transform_mode">Transform</string>
+    <string name="draw_mode">Draw</string>
+</resources>
